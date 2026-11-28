@@ -5,7 +5,7 @@
 
 ## About Me
 
-Hey there I'm Ashir, and I've been working with web applications for over 3 years, developing both visually and logically complex solutions.
+Hey there I'm Ashir, and I've been working with web applications for over 4 years, developing both visually and logically complex solutions.
 
 I've collaborated with people all over the world, working within teams or independently and that's the experience I enjoy the most to be honest.
 
