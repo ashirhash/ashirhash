@@ -1,3 +1,9 @@
+<picture>
+<source media=" (prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/ pixel-room?username=ashirhash&mode=light&v=2026-11-11" />
+<img src="https://www.gitskins.com/api/section/pixel-room?
+username=ashirhash&mode=dark&v=2026-11-11" width="100%" alt="Ashir Hashmi's pixel studio" />
+</picture>
+
 # Ashir Hashmi
 **Javascript Engineer**
 
